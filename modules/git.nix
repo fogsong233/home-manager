@@ -12,7 +12,7 @@
         name = "fogsong233";
         email = "fogsong233@gmail.com";
       };
-      core.editor = "nvim";
+      core.editor = "vim";
     };
   };
 }

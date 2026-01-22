@@ -2,17 +2,10 @@
 
 {
   home.packages = with pkgs; [
-    git
+    nushell
   ];
 
-  programs.git = {
+  programs.nushell = {
     enable = true;
-    userName = "fogsong233";
-    userEmail = "fogsong233@gmail.com";
-    settings = {
-      core = {
-        editor = "vim";
-      };
-    };
   };
 }
