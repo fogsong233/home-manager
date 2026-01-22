@@ -7,12 +7,12 @@
 
   programs.git = {
     enable = true;
-    userName = "fogsong233";
-    userEmail = "fogsong233@gmail.com";
     settings = {
-      core = {
-        editor = "vim";
+      user = {
+        name = "fogsong233";
+        email = "fogsong233@gmail.com";
       };
+      core.editor = "nvim";
     };
   };
 }
