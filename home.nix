@@ -1,7 +1,10 @@
 { config, pkgs, ... }:
 
 {
-  imports = [ ./modules/git.nix ];
+  imports = map (x: ./modules/${x}.nix) [
+    "git"
+    "nushell"
+  ];
   # Home Manager needs a bit of information about you and the paths it should
   # manage.
   home.username = "kacent";
