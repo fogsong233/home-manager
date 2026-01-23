@@ -8,6 +8,6 @@
   programs.starship = {
     enable = true;
     enableNushellIntegration = true;
-    settings = fromTOML (builtins.readFile ../toml/spaceship.toml);
+    settings = fromTOML (builtins.readFile ../extra/spaceship.toml);
   };
 }
